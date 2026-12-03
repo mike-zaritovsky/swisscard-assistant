@@ -1,0 +1,2762 @@
+{
+ "https://www.americanexpress.ch/de": {
+  "alternates": {
+   "en": "https://www.americanexpress.ch/en"
+  },
+  "lang": "de",
+  "site": "www.americanexpress.ch",
+  "title": "Kreditkarten von American Express"
+ },
+ "https://www.americanexpress.ch/de/karten/freundschaftswerbung": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.americanexpress.ch",
+  "title": "American Express® Karten weiterempfehlen"
+ },
+ "https://www.americanexpress.ch/de/karten/privatkunden-karten/americanexpress-card": {
+  "alternates": {
+   "en": "https://www.americanexpress.ch/en/cards/private-customers-cards/americanexpress-card"
+  },
+  "lang": "de",
+  "site": "www.americanexpress.ch",
+  "title": "American Express® Card"
+ },
+ "https://www.americanexpress.ch/de/karten/privatkunden-karten/blue": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.americanexpress.ch",
+  "title": "American Express BLUE Kreditkarte"
+ },
+ "https://www.americanexpress.ch/de/karten/privatkunden-karten/credit-card-gold": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.americanexpress.ch",
+  "title": "American Express® Credit Card Gold"
+ },
+ "https://www.americanexpress.ch/de/karten/privatkunden-karten/gold-card": {
+  "alternates": {
+   "en": "https://www.americanexpress.ch/en/cards/private-customers-cards/gold-card"
+  },
+  "lang": "de",
+  "site": "www.americanexpress.ch",
+  "title": "American Express® Gold Card: Airport- Lounge-Zugang, Dining und mehr"
+ },
+ "https://www.americanexpress.ch/de/karten/privatkunden-karten/platinum-card": {
+  "alternates": {
+   "en": "https://www.americanexpress.ch/en/cards/private-customers-cards/platinum-card"
+  },
+  "lang": "de",
+  "site": "www.americanexpress.ch",
+  "title": "American Express Platinum Card®"
+ },
+ "https://www.americanexpress.ch/en": {
+  "alternates": {
+   "de": "https://www.americanexpress.ch/de"
+  },
+  "lang": "en",
+  "site": "www.americanexpress.ch",
+  "title": "Credit card from American Express"
+ },
+ "https://www.americanexpress.ch/en/cards/private-customers-cards/americanexpress-card": {
+  "alternates": {
+   "de": "https://www.americanexpress.ch/de/karten/privatkunden-karten/americanexpress-card"
+  },
+  "lang": "en",
+  "site": "www.americanexpress.ch",
+  "title": "American Express® Card"
+ },
+ "https://www.americanexpress.ch/en/cards/private-customers-cards/gold-card": {
+  "alternates": {
+   "de": "https://www.americanexpress.ch/de/karten/privatkunden-karten/gold-card"
+  },
+  "lang": "en",
+  "site": "www.americanexpress.ch",
+  "title": "American Express® Gold Card: with airport lounge access, dining and more"
+ },
+ "https://www.americanexpress.ch/en/cards/private-customers-cards/platinum-card": {
+  "alternates": {
+   "de": "https://www.americanexpress.ch/de/karten/privatkunden-karten/platinum-card"
+  },
+  "lang": "en",
+  "site": "www.americanexpress.ch",
+  "title": "American Express Platinum Card®"
+ },
+ "https://www.cashback-cards.ch/de": {
+  "alternates": {
+   "en": "https://www.cashback-cards.ch/en"
+  },
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Cashback Cards – die Schweizer Gratis-Kreditkarten mit bis zu 1 % Cashback"
+ },
+ "https://www.cashback-cards.ch/de/beantragen-app": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Gratis Kreditkarten beantragen"
+ },
+ "https://www.cashback-cards.ch/de/beantragen-app/amex-mastercard": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Kartenduo American Express & Mastercard"
+ },
+ "https://www.cashback-cards.ch/de/beantragen-app/amex-visa": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Kartenduo American Express & Visa Card"
+ },
+ "https://www.cashback-cards.ch/de/cards": {
+  "alternates": {
+   "en": "https://www.cashback-cards.ch/en/cards"
+  },
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Cashback Cards Schweiz – Gratis Kreditkarten mit bis zu 1 % Cashback"
+ },
+ "https://www.cashback-cards.ch/de/cashback": {
+  "alternates": {
+   "en": "https://www.cashback-cards.ch/en/cashback"
+  },
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Mehr Cashback im Alltag – Jetzt mit jeder Zahlung profitieren"
+ },
+ "https://www.cashback-cards.ch/de/cashback-cards-empfehlen": {
+  "alternates": {
+   "en": "https://www.cashback-cards.ch/en/cashback-cards-referral"
+  },
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Freunde einladen und gemeinsam mit Cashback Cards profitieren"
+ },
+ "https://www.cashback-cards.ch/de/cashback/teilnahmebedigungen": {
+  "alternates": {
+   "en": "https://www.cashback-cards.ch/en/cashback/terms-and-conditions"
+  },
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Teilnahmebedingungen Cashback Rechner Promotion"
+ },
+ "https://www.cashback-cards.ch/de/digital-services": {
+  "alternates": {
+   "en": "https://www.cashback-cards.ch/en/digital-services"
+  },
+  "lang": "de",
+  "site": "www.cashback-cards.ch",
+  "title": "Zahle digital und flexibel – mit Cashback Cards"
+ },
+ "https://www.cashback-cards.ch/en": {
+  "alternates": {
+   "de": "https://www.cashback-cards.ch/de"
+  },
+  "lang": "en",
+  "site": "www.cashback-cards.ch",
+  "title": "Free Cashback credit cards – get up to 1% cashback"
+ },
+ "https://www.cashback-cards.ch/en/cards": {
+  "alternates": {
+   "de": "https://www.cashback-cards.ch/de/cards"
+  },
+  "lang": "en",
+  "site": "www.cashback-cards.ch",
+  "title": "Cashback Cards – the free Swiss credit cards"
+ },
+ "https://www.cashback-cards.ch/en/cashback": {
+  "alternates": {
+   "de": "https://www.cashback-cards.ch/de/cashback"
+  },
+  "lang": "en",
+  "site": "www.cashback-cards.ch",
+  "title": "How Cashback works"
+ },
+ "https://www.cashback-cards.ch/en/cashback-cards-referral": {
+  "alternates": {
+   "de": "https://www.cashback-cards.ch/de/cashback-cards-empfehlen"
+  },
+  "lang": "en",
+  "site": "www.cashback-cards.ch",
+  "title": "Recommend the Cashback Cards to others"
+ },
+ "https://www.cashback-cards.ch/en/cashback/terms-and-conditions": {
+  "alternates": {
+   "de": "https://www.cashback-cards.ch/de/cashback/teilnahmebedigungen"
+  },
+  "lang": "en",
+  "site": "www.cashback-cards.ch",
+  "title": "Terms and conditions"
+ },
+ "https://www.cashback-cards.ch/en/digital-services": {
+  "alternates": {
+   "de": "https://www.cashback-cards.ch/de/digital-services"
+  },
+  "lang": "en",
+  "site": "www.cashback-cards.ch",
+  "title": "Mobile payment and digital services with Cashback Cards"
+ },
+ "https://www.cashback-cards.ch/en/terms-and-conditions": {
+  "alternates": {},
+  "lang": "en",
+  "site": "www.cashback-cards.ch",
+  "title": "Terms and Conditions"
+ },
+ "https://www.getswisscard.ch/de": {
+  "alternates": {
+   "en": "https://www.getswisscard.ch/en"
+  },
+  "lang": "de",
+  "site": "www.getswisscard.ch",
+  "title": "Einfach, sicher und gratis: die swisscard Kreditkarte"
+ },
+ "https://www.getswisscard.ch/de/app-download": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.getswisscard.ch",
+  "title": "App Download"
+ },
+ "https://www.getswisscard.ch/en": {
+  "alternates": {
+   "de": "https://www.getswisscard.ch/de"
+  },
+  "lang": "en",
+  "site": "www.getswisscard.ch",
+  "title": "Easy, secure and free: the swisscard credit card"
+ },
+ "https://www.getswisscard.ch/en/app-download": {
+  "alternates": {},
+  "lang": "en",
+  "site": "www.getswisscard.ch",
+  "title": "App Download"
+ },
+ "https://www.miles-and-more-cards.ch/de": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Kreditkarten"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Kreditkarten für Firmenkunden"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden/kartenpakete-dienstleistungen": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients/card-services"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS KMU Kartendienstleistungen"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden/kartenpakete-dienstleistungen/loyalitaetsprogramme": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients/card-services/loyalty-programs"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS KMU Kreditkarten Loyalitätsprogramme"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden/kartenpakete-dienstleistungen/sixt-advantage-circle": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients/card-services/sixt-advantage-circle"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SIXT Advantage Circle Mitgliedschaft"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden/kartenpakete-dienstleistungen/versicherungen": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients/card-services/insurances"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Versicherungen für SWISS KMU Kartenpakete"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS KMU Kreditkarten-Pakete"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-gold": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-gold"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS KMU Gold Kreditkarten-Paket"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-platinum": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-platinum"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS KMU Platinum Kreditkarten-Paket"
+ },
+ "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-silver": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-silver"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS KMU Silver Kreditkarten-Paket"
+ },
+ "https://www.miles-and-more-cards.ch/de/kartenantrag/classic": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Classic"
+ },
+ "https://www.miles-and-more-cards.ch/de/kartenantrag/classic-frequent-traveller": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Classic Frequent Traveller"
+ },
+ "https://www.miles-and-more-cards.ch/de/kartenantrag/classic-plus": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Classic Plus"
+ },
+ "https://www.miles-and-more-cards.ch/de/kartenantrag/gold": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Gold"
+ },
+ "https://www.miles-and-more-cards.ch/de/kartenantrag/gold-plus": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Gold Plus"
+ },
+ "https://www.miles-and-more-cards.ch/de/kartenantrag/platinum": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Platinum"
+ },
+ "https://www.miles-and-more-cards.ch/de/kartenantrag/platinum-status": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Platinum Status"
+ },
+ "https://www.miles-and-more-cards.ch/de/meilen": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/miles"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Meilen Übersicht"
+ },
+ "https://www.miles-and-more-cards.ch/de/meilen/meilen-einloesen": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/miles/redeeming-miles"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Meilen Einlösen"
+ },
+ "https://www.miles-and-more-cards.ch/de/meilen/meilen-einloesen/milespay": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/miles/redeeming-miles/milespay"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "MilesPay"
+ },
+ "https://www.miles-and-more-cards.ch/de/meilen/meilen-sammeln": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/miles/earn-miles"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Meilen Sammeln"
+ },
+ "https://www.miles-and-more-cards.ch/de/meilen/meilenrechner": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/miles/mileage-calculator"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Meilenrechner"
+ },
+ "https://www.miles-and-more-cards.ch/de/meilen/meilenrechner/meilenrechner-terms-conditions": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/miles/mileage-calculator/mileage-calculator-terms-conditions"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Teilnahmebedingungen Meilenrechner Promotion"
+ },
+ "https://www.miles-and-more-cards.ch/de/meilen/meilenverfall": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/miles/mileage-expiration"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Meilenverfall Stoppen"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/first-class-check-in": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/first-class-check-in"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "First Class Check-In SWISS Miles & More Kreditkarten"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/sixt": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/sixt"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SIXT"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/swiss-value-pack": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/swiss-value-pack"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS ValuePack"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/travel-packages": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/travel-packages"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Travel Package"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/versicherungen": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/insurances"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Kreditkartenversicherungen"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kartenvergleich": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-comparison"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Kreditkarten vergleichen"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/classic": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/classic"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/gold": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/gold"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Kreditkarten für Statuskunden"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden/classic-plus": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers/classic-plus"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Classic Plus für Statuskunden"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden/gold-plus": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers/gold-plus"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Gold Plus für Statuskunden"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden/platinum-status": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers/platinum-status"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Platinum für Statuskunden"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/platinum": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/platinum"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Platinum Statuskreditkarte"
+ },
+ "https://www.miles-and-more-cards.ch/de/privatkunden/miles-and-more-cards-empfehlen": {
+  "alternates": {
+   "en": "https://www.miles-and-more-cards.ch/en/private-customers/miles-and-more-cards-referral"
+  },
+  "lang": "de",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Freundschaftswerbung"
+ },
+ "https://www.miles-and-more-cards.ch/en": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More credit cards"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS credit cards for business clients"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients/card-services": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kartenpakete-dienstleistungen"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS SME Card Packages services"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients/card-services/insurances": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kartenpakete-dienstleistungen/versicherungen"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Insurances for SWISS SME card packages"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients/card-services/loyalty-programs": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kartenpakete-dienstleistungen/loyalitaetsprogramme"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS SME Card Packages loyalty programs"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients/card-services/sixt-advantage-circle": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kartenpakete-dienstleistungen/sixt-advantage-circle"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SIXT Advantage Circle membership"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS SME Credit Card Packages"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-gold": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-gold"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS SME Gold Credit Card Package"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-platinum": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-platinum"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS SME Platinum Credit Card Package"
+ },
+ "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-silver": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-silver"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS SME Silver Credit Card Package"
+ },
+ "https://www.miles-and-more-cards.ch/en/miles": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/meilen"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Miles Overview"
+ },
+ "https://www.miles-and-more-cards.ch/en/miles/earn-miles": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/meilen/meilen-sammeln"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Collect miles"
+ },
+ "https://www.miles-and-more-cards.ch/en/miles/mileage-calculator": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/meilen/meilenrechner"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Mileage Calculator"
+ },
+ "https://www.miles-and-more-cards.ch/en/miles/mileage-calculator/mileage-calculator-terms-conditions": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/meilen/meilenrechner/meilenrechner-terms-conditions"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Terms and conditions Mileage calculator promotion"
+ },
+ "https://www.miles-and-more-cards.ch/en/miles/mileage-expiration": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/meilen/meilenverfall"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Stop miles expiry"
+ },
+ "https://www.miles-and-more-cards.ch/en/miles/redeeming-miles": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/meilen/meilen-einloesen"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Redeem miles"
+ },
+ "https://www.miles-and-more-cards.ch/en/miles/redeeming-miles/milespay": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/meilen/meilen-einloesen/milespay"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "MilesPay"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-comparison": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kartenvergleich"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Compare SWISS Miles & More cards"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/first-class-check-in": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/first-class-check-in"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "First Class Check-in SWISS Miles & More credit cards"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/insurances": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/versicherungen"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Credit Card Insurance"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/sixt": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/sixt"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SIXT"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/swiss-value-pack": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/swiss-value-pack"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS ValuePack"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-card-services/travel-packages": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kartendienstleistungen/travel-packages"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Travel Package"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/classic": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/classic"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Credit cards for status customers"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers/classic-plus": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden/classic-plus"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Classic Plus for Status members"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers/gold-plus": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden/gold-plus"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Gold Plus for Status members"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers/platinum-status": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden/platinum-status"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More Platinum for Status members"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/gold": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/gold"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/platinum": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/platinum"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "SWISS Miles & More"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/miles-and-more-cards-referral": {
+  "alternates": {
+   "de": "https://www.miles-and-more-cards.ch/de/privatkunden/miles-and-more-cards-empfehlen"
+  },
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Friendship referral"
+ },
+ "https://www.miles-and-more-cards.ch/en/private-customers/miles-and-more-cards-referral/terms-and-conditions": {
+  "alternates": {},
+  "lang": "en",
+  "site": "www.miles-and-more-cards.ch",
+  "title": "Terms and Conditions"
+ },
+ "https://www.swisscard.ch/de": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard AECS der Schweizer Kreditkartenanbieter"
+ },
+ "https://www.swisscard.ch/de/firmenkunden": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Firmenkunden"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/banken": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/banks"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Karten für Privatbanken"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/banken/american-express": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/banks/american-express"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "American Express Karten für Privatbanken"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/banken/kontakt-und-partnerschaft": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/banks/contact-and-partnership"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kontakt und Partnerschaft für Privatbanken"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/banken/swiss-miles-and-more": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/banks/swiss-miles-and-more"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "SWISS Miles & More Kreditkarten für Privatbanken"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/banken/world-mastercard": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/banks/world-mastercard"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "World Mastercard Kreditkarten für Privatbanken"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/banken/world-mastercard-gold-eur-usd": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/banks/world-mastercard-gold-eur-usd"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "World Mastercard Gold EUR/USD für Privatbanken"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Firmenkreditkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kartenübersicht Business und Corporate Karten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/business-easy-kartenpaket-gold": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/business-easy-gold-card-package"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Business Easy Kartenpaket Gold"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/business-easy-kartenpaket-silver": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/business-easy-silver-card-package"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Business Easy Kartenpaket Silver"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/credit-suisse-duo-kartenpaket-gold": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/credit-suisse-duo-gold-card-package"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Credit Suisse Duo Kartenpaket Gold"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/credit-suisse-duo-kartenpaket-silver": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/credit-suisse-duo-silver-card-package"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Credit Suisse Duo Kartenpaket Silver"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/credit-suisse-einzelkarten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/credit-suisse-business-cards"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Credit Suisse Einzelkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/credit-suisse-mastercard-business-euro": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/credit-suisse-mastercard-business-euro"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Business Euro"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-business-euro": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-business-euro"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Business Euro"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-business-gold": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-business-gold"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Business Gold"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-business-standard": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-business-standard"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Business Standard"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-corporate-dollar": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-corporate-dollar"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Corporate Dollar"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kartendienstleistungen für Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/loyalitaetsprogramme": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services/loyaltyprograms"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Loyalitätsprogramme für Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/loyalitaetsprogramme/mastercard-kartenumsatzbonus": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services/loyaltyprograms/mastercard-card-spending-bonus"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard Kartenumsatzbonus"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/mastercard-picture-card": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services/mastercard-picture-card"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard Picture Card für Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/online-services": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services/online-services"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Online-Services für Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/online-services/company-online": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services/online-services/company-online"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "CompanyOnline für Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/online-services/data-services": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services/online-services/data-services"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Data-Services für Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/versicherungen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services/insurances"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Versicherungen für Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/versicherungen/zusatzversicherungen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/card-services/insurances/supplementary-insurance"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Zusatzversicherungen für Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/services": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/services"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Hilfe-Center Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/services/lastschriftverfahren": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/services/direct-debit"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Lastschriftverfahren Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/firmenkarten/services/vollmacht": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/business-cards/services/power-of-attorney"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Vollmacht Firmenkarten"
+ },
+ "https://www.swisscard.ch/de/firmenkunden/haendler": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/business-customers/merchants"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Bezahllösungen für Händler"
+ },
+ "https://www.swisscard.ch/de/fremdwaehrungskurse": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/foreigncurrencies-exchange-rates"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Fremdwährungskurse für Kartenzahlungen"
+ },
+ "https://www.swisscard.ch/de/fremdwaehrungskurse/fremdwaehrungen-glossar": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/foreigncurrencies-exchange-rates/foreigncurrencies-exchange-rates-glossary"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Fremdwährungen Glossar"
+ },
+ "https://www.swisscard.ch/de/fremdwaehrungskurse/fremdwaehrungs-disclaimer": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "fremdwaehrungs-disclaimer"
+ },
+ "https://www.swisscard.ch/de/karriere": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/careers"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Karriere"
+ },
+ "https://www.swisscard.ch/de/karriere/berufsfelder": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/careers/career-areas"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Unsere Berufsfelder"
+ },
+ "https://www.swisscard.ch/de/karriere/bewerbungsprozess": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/careers/application-process"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Unser Bewerbungsprozess"
+ },
+ "https://www.swisscard.ch/de/karriere/mitarbeitendenbenefits": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/careers/employee-benefits"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Benefits für Mitarbeitende"
+ },
+ "https://www.swisscard.ch/de/kontakt": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/contact"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kontakt & Telefonnummern"
+ },
+ "https://www.swisscard.ch/de/kontakt/bankverbindungen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/contact/banking-connections"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Bankverbindungen"
+ },
+ "https://www.swisscard.ch/de/microsites/credibill": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/microsites/credibill"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Credibill"
+ },
+ "https://www.swisscard.ch/de/microsites/employee-teamswisscard": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/microsites/employee-teamswisscard"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Unsere Mitarbeitenden"
+ },
+ "https://www.swisscard.ch/de/microsites/pointup-kreditkarten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/microsites/pointup-credit-cards"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "pointup Kreditkarten"
+ },
+ "https://www.swisscard.ch/de/microsites/swisscard-app": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/microsites/swisscard-app"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard App"
+ },
+ "https://www.swisscard.ch/de/privatkunden": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kartenprodukte & Dienstleistungen Privatkunden"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarten Dienstleistungen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/bonusprogramme": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/bonus-programs"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarten-Bonusprogramme"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/bonusprogramme/mastercard-priceless-cities": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/bonus-programs/mastercard-priceless-cities"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Priceless® Cities"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Digital Services"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/click-to-pay": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/click-to-pay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Click to Pay"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mobile Payment"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment/apple-pay": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment/apple-pay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Apple Pay"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment/google-pay": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment/google-pay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Google Pay™️"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment/samsung-pay": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment/samsung-pay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Samsung Pay"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment/swatch-pay": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment/swatch-pay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swatch Pay"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/swisscard-app": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/swisscard-app"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard App"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/web-services": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/web-services"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Web Services"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/travel-und-conciergeservice": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/travel-and-concierge-service"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Travel und Concierge Service"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarten Versicherungen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/all-mobile-versicherung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/all-mobile-insurance"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "„All Mobile“: Zusatzversicherung Ihrer Kreditkarte"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/cyber-versicherung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/cyber-insurance"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Cyber Security: Kreditkarten-Zusatzversicherung"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/kreditkarten-saldo-versicherung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/balance-protection-insurance"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarten Saldo-Versicherung"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/reise-versicherung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/travel-insurance"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Reiseversicherung: Zusatzversicherung Ihrer Kreditkarte"
+ },
+ "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/schadenmeldung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/notification-of-claim"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Schadenmeldung"
+ },
+ "https://www.swisscard.ch/de/privatkunden/produkte": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/products"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Übersicht Kreditkarten"
+ },
+ "https://www.swisscard.ch/de/privatkunden/produkte/kreditkarten-weiterempfehlen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/products/recommend-creditcard"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarte weiterempfehlen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Hilfe-Center & Kundendienst"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/3d-secure": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/3d-secure"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "3-D Secure für sicheres Onlineshopping"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/adressaenderung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/change-of-address"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Adressänderung: Umzug – Adresse ändern"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/americanexpress": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/americanexpress"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "American Express: Hilfe-Center & Kartenservices"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/aml": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/aml"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Aufsichtsrechtliche Vorgaben"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/aml/information-video-identifikation": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/aml/information-on-video-identification"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Echtheitsbestätigte Ausweiskopie online"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/apple-pay-einrichten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/register-apple-pay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Apple Pay einrichten"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/beanstandung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/complaint"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Belastung auf der Kreditkarte beanstanden"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/cashback-cards": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/cashback-cards"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Cashback Cards: Hilfe-Center & Kartenservices"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/cashback-kreditkarte": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/cashback-credit-card"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "CASHBACK Kreditkarte: Hilfe-Center & Kartenservices"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/e-bill": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/e-bill"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "eBill"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/ersatzkarte-bestellen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/oder-replacement-card"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Ersatzkarte bestellen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/googlepay-einrichten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/setting-up-googlepay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Google Pay einrichten"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/kartenakzeptanz": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/card-acceptance"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kartenakzeptanz"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/kartenlimit": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/card-limit"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarte: Limite anpassen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/kontaktlos": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/contactless"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kontaktlos bezahlen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/kreditkarte-sperren": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/block-credit-card"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarte sperren"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/kreditkarten-swisscard-archiv": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/creditcards-swisscard-archive"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkartenarchiv von Swisscard"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/kreditkartenabrechnung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/creditcard-statement"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkartenabrechnung"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/kundendaten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/customer-data"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Hilfe zu meinen Kundendaten"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/lastschriftverfahren": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/direct-debit"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Lastschriftverfahren"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/mastercard": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/mastercard"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard: Hilfe-Center & Kartenservices"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/miles-and-more-cards": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/miles-and-more-cards"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Miles and More Kreditkarten: Hilfe-Center & Kartenservices"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/mydrive": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/mydrive"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Mydrive Kreditkarte: Hilfe-Center & Kartenservices"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/namensaenderung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/change-of-name"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Namensänderung: Name ändern bei Kreditkarte"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/pin-bestellen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/order-pin"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarten-PIN bestellen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/pin-vergessen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/forgotten-change-pin"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarten PIN vergessen/ändern"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/pointup-kreditkarten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/pointup"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Hilfe-Center & Kartenservices pointup Kreditkarten"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/poinz-cards": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/poinz-cards"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "poinz Cards: Hilfe-Center & Kartenservices"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/samsung-pay-einrichten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/register-samsung-pay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Samsung PAY einrichten"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/sicherheitstipps": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/security-tips"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Sicherheitstipps für Kreditkarten"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/swatchpay-einrichten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/register-swatchpay"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swatch Pay aktivieren"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/swisscard-app-neues-geraet": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/swisscard-app-new-device"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard App auf neuem Gerät aktivieren"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/swisscard-login": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/swisscard-login"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard Login"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/swisscard-login-erstellen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/swisscard-login-create"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard Login erstellen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/teilzahlung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/installment"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Teilzahlungsoption"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/vollmacht": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/power-of-attorney"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Vollmacht erteilen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/zinsnachweis": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/certificate-of-interest"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Kreditkarten Zinsnachweis bestellen"
+ },
+ "https://www.swisscard.ch/de/privatkunden/services/zusatzkarte": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/private-customers/services/additional-card"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Zusatzkarte beantragen"
+ },
+ "https://www.swisscard.ch/de/rechtlichebedingungen-hinweise": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/legal-conditions-and-information"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Rechtliche Bedingungen und Hinweise"
+ },
+ "https://www.swisscard.ch/de/unternehmen": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Über uns"
+ },
+ "https://www.swisscard.ch/de/unternehmen/geschaeftsleitung": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/management"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Geschäftsleitung"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/media"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Medien"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien/2022/geschaeftleitungsmitglieder": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Public Relations Detail"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien/2022/globus-partnerschaft": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Public Relations Detail"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien/2022/poinz-lancierung-von-schweizer-cashback-waehrung": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Public Relations Detail"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien/2023/geschaeftleitungsmitglied-chief-growth-officer": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Public Relations Detail"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien/2026/partnerschaft-andreas-caminada": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Public Relations Detail"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien/nahost-information": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Konflikt Information Iran Nahost und Golfstaaten"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien/social-media": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Social Media"
+ },
+ "https://www.swisscard.ch/de/unternehmen/medien/social-media/nutzungsbedingungen": {
+  "alternates": {},
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Social Media Nutzungsbedingungen"
+ },
+ "https://www.swisscard.ch/de/unternehmen/netzwerk": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/network"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Unser Netzwerk"
+ },
+ "https://www.swisscard.ch/de/unternehmen/payment-erlebnis": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/payment-experience"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Payment Erlebnis"
+ },
+ "https://www.swisscard.ch/de/unternehmen/werte-kultur": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/values-culture"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Unsere Kultur"
+ },
+ "https://www.swisscard.ch/de/unternehmen/werte-kultur/code-of-conduct": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/values-culture/code-of-conduct"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Code of Conduct"
+ },
+ "https://www.swisscard.ch/de/unternehmen/werte-kultur/vielfalt": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/values-culture/our-diversity"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Unsere Vielfalt"
+ },
+ "https://www.swisscard.ch/de/unternehmen/werte-kultur/werte": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/values-culture/values"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Unser Purpose & unsere Werte"
+ },
+ "https://www.swisscard.ch/de/unternehmen/zahlen-und-fakten": {
+  "alternates": {
+   "en": "https://www.swisscard.ch/en/company/facts-and-figures"
+  },
+  "lang": "de",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard in Zahlen"
+ },
+ "https://www.swisscard.ch/en": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard AECS, the Swiss credit card company"
+ },
+ "https://www.swisscard.ch/en/business-customers": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Business customers"
+ },
+ "https://www.swisscard.ch/en/business-customers/banks": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/banken"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Cards for Private Banks"
+ },
+ "https://www.swisscard.ch/en/business-customers/banks/american-express": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/banken/american-express"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "American Express Cards for Private Banks"
+ },
+ "https://www.swisscard.ch/en/business-customers/banks/contact-and-partnership": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/banken/kontakt-und-partnerschaft"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Contact and Partnership for private banks"
+ },
+ "https://www.swisscard.ch/en/business-customers/banks/swiss-miles-and-more": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/banken/swiss-miles-and-more"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "SWISS Miles & More credit cards for Private Banks"
+ },
+ "https://www.swisscard.ch/en/business-customers/banks/world-mastercard": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/banken/world-mastercard"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "World Mastercard credit card for Private Banks"
+ },
+ "https://www.swisscard.ch/en/business-customers/banks/world-mastercard-gold-eur-usd": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/banken/world-mastercard-gold-eur-usd"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "World Mastercard Gold EUR/USD Card for Private Banks"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Cards overview for business and corporate cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/business-easy-gold-card-package": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/business-easy-kartenpaket-gold"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Business Easy Gold card package"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/business-easy-silver-card-package": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/business-easy-kartenpaket-silver"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Business Easy Silver card package"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/credit-suisse-business-cards": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/credit-suisse-einzelkarten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Business Cards for Credit Suisse Customers"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/credit-suisse-duo-gold-card-package": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/credit-suisse-duo-kartenpaket-gold"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit Suisse Duo Gold card package"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/credit-suisse-duo-silver-card-package": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/credit-suisse-duo-kartenpaket-silver"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit Suisse Duo Silver card package"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/credit-suisse-mastercard-business-euro": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/credit-suisse-mastercard-business-euro"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Business Euro"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-business-euro": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-business-euro"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Business Euro"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-business-gold": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-business-gold"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Business Gold"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-business-standard": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-business-standard"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Business Standard"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-corporate-dollar": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-corporate-dollar"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Corporate Dollar"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Card services for business cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services/insurances": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/versicherungen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Insurances for Business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services/insurances/supplementary-insurance": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/versicherungen/zusatzversicherungen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Supplementary insurances for business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services/loyaltyprograms": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/loyalitaetsprogramme"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Loyalty programs business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services/loyaltyprograms/mastercard-card-spending-bonus": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/loyalitaetsprogramme/mastercard-kartenumsatzbonus"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard Card Spendig Bonus for business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services/mastercard-picture-card": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/mastercard-picture-card"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard Picture Card for Business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services/online-services": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/online-services"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Online-Services for Business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services/online-services/company-online": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/online-services/company-online"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "CompanyOnline for Business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/card-services/online-services/data-services": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/kartendienstleistungen/online-services/data-services"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Data-Services for Business credit cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/services": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/services"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Help-Center & card services business cards"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/services/direct-debit": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/services/lastschriftverfahren"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Direct debit scheme for business customers"
+ },
+ "https://www.swisscard.ch/en/business-customers/business-cards/services/power-of-attorney": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/services/vollmacht"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Power of Attorney"
+ },
+ "https://www.swisscard.ch/en/business-customers/merchants": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/firmenkunden/haendler"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Payment solutions for Merchants"
+ },
+ "https://www.swisscard.ch/en/careers": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/karriere"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Careers"
+ },
+ "https://www.swisscard.ch/en/careers/application-process": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/karriere/bewerbungsprozess"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Our application process"
+ },
+ "https://www.swisscard.ch/en/careers/career-areas": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/karriere/berufsfelder"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Our career areas"
+ },
+ "https://www.swisscard.ch/en/careers/employee-benefits": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/karriere/mitarbeitendenbenefits"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Employee benefits"
+ },
+ "https://www.swisscard.ch/en/company": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "About us"
+ },
+ "https://www.swisscard.ch/en/company/facts-and-figures": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/zahlen-und-fakten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard in figures"
+ },
+ "https://www.swisscard.ch/en/company/management": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/geschaeftsleitung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Executive Board"
+ },
+ "https://www.swisscard.ch/en/company/media": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/medien"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Media"
+ },
+ "https://www.swisscard.ch/en/company/network": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/netzwerk"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Our network"
+ },
+ "https://www.swisscard.ch/en/company/payment-experience": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/payment-erlebnis"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Payment Experience"
+ },
+ "https://www.swisscard.ch/en/company/values-culture": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/werte-kultur"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Our Culture"
+ },
+ "https://www.swisscard.ch/en/company/values-culture/code-of-conduct": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/werte-kultur/code-of-conduct"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Code of Conduct"
+ },
+ "https://www.swisscard.ch/en/company/values-culture/our-diversity": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/werte-kultur/vielfalt"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Our diversity"
+ },
+ "https://www.swisscard.ch/en/company/values-culture/values": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/unternehmen/werte-kultur/werte"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Our purpose & our values"
+ },
+ "https://www.swisscard.ch/en/contact": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/kontakt"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Contact & phone numbers"
+ },
+ "https://www.swisscard.ch/en/contact/banking-connections": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/kontakt/bankverbindungen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Bank details"
+ },
+ "https://www.swisscard.ch/en/foreigncurrencies-exchange-rates": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/fremdwaehrungskurse"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Foreign currency exchange rates for card payments"
+ },
+ "https://www.swisscard.ch/en/foreigncurrencies-exchange-rates/foreigncurrencies-exchange-rates-disclaimer": {
+  "alternates": {},
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "foreigncurrencies-exchange-rates-disclaimer"
+ },
+ "https://www.swisscard.ch/en/foreigncurrencies-exchange-rates/foreigncurrencies-exchange-rates-glossary": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/fremdwaehrungskurse/fremdwaehrungen-glossar"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Foreign currency glossary"
+ },
+ "https://www.swisscard.ch/en/legal-conditions-and-information": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/rechtlichebedingungen-hinweise"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Legal Conditions and information"
+ },
+ "https://www.swisscard.ch/en/legal-conditions-and-information/terms-of-use-website": {
+  "alternates": {},
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Terms of use Website"
+ },
+ "https://www.swisscard.ch/en/microsites/credibill": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/microsites/credibill"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credibill"
+ },
+ "https://www.swisscard.ch/en/microsites/employee-teamswisscard": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/microsites/employee-teamswisscard"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Our employees"
+ },
+ "https://www.swisscard.ch/en/microsites/pointup-credit-cards": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/microsites/pointup-kreditkarten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "pointup credit cards"
+ },
+ "https://www.swisscard.ch/en/microsites/swisscard-app": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/microsites/swisscard-app"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard App"
+ },
+ "https://www.swisscard.ch/en/private-customers": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Card products and services for private customers"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit card services"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/bonus-programs": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/bonusprogramme"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit card bonus programmes"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/bonus-programs/mastercard-priceless-cities": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/bonusprogramme/mastercard-priceless-cities"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard® Priceless® Cities"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Digital Services"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/click-to-pay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/click-to-pay"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Click to Pay"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mobile Payment"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment/apple-pay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment/apple-pay"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Apple Pay"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment/google-pay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment/google-pay"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Google Pay"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment/samsung-pay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment/samsung-pay"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Samsung Pay"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/mobile-payment/swatch-pay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/mobile-payment/swatch-pay"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Swatch Pay"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/swisscard-app": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/swisscard-app"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard app"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/web-services": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/web-services"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Web Services"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit card insurance"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/all-mobile-insurance": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/all-mobile-versicherung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "All Mobile: Additional insurance with your credit card"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/balance-protection-insurance": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/kreditkarten-saldo-versicherung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Balance Protection Insurance credit cards"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/cyber-insurance": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/cyber-versicherung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Cyber Security: Additional credit card insurance"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/notification-of-claim": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/schadenmeldung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Notification of claim"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/insurances/travel-insurance": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/versicherungen/reise-versicherung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Travel insurance: Additional insurance for your credit card"
+ },
+ "https://www.swisscard.ch/en/private-customers/credit-card-services/travel-and-concierge-service": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/travel-und-conciergeservice"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Travel & Concierge Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/products": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/produkte"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit card overview"
+ },
+ "https://www.swisscard.ch/en/private-customers/products/recommend-creditcard": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/produkte/kreditkarten-weiterempfehlen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Recommend credit card"
+ },
+ "https://www.swisscard.ch/en/private-customers/services": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Help Centre & Customer Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/3d-secure": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/3d-secure"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "3-D Secure for safe online shopping"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/additional-card": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/zusatzkarte"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Apply for additional card"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/americanexpress": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/americanexpress"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "American Express: Help-Center & Card Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/aml": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/aml"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Regulatory requirements"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/aml/information-on-video-identification": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/aml/information-video-identifikation"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Video identification for ID"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/block-credit-card": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/kreditkarte-sperren"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit Card Blocking"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/card-acceptance": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/kartenakzeptanz"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Card Acceptance"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/card-limit": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/kartenlimit"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Change credit card limit"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/cashback-cards": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/cashback-cards"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Cashback Cards:Help Center & Card Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/cashback-credit-card": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/cashback-kreditkarte"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "CASHBACK credit card: Help Center & Card Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/certificate-of-interest": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/zinsnachweis"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Certificate of interest for credit cards"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/change-of-address": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/adressaenderung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Change of address: moved – change your address"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/change-of-name": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/namensaenderung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Name change: Change a name on a credit card"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/complaint": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/beanstandung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Dispute a credit card charge"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/contactless": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/kontaktlos"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Pay contactless"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/creditcard-statement": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/kreditkartenabrechnung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit card statement"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/creditcards-swisscard-archive": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/kreditkarten-swisscard-archiv"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard credit card archive"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/customer-data": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/kundendaten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Help for my customer data"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/direct-debit": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/lastschriftverfahren"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Direct Debit"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/e-bill": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/e-bill"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "eBill"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/forgotten-change-pin": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/pin-vergessen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Credit card PIN forgotten"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/installment": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/teilzahlung"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Instalment facility"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/mastercard": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/mastercard"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mastercard: Help Center & Card Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/miles-and-more-cards": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/miles-and-more-cards"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Miles and More credit cards: Help Center & Card Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/mydrive": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/mydrive"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Mydrive credit card: Help Center & Card Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/oder-replacement-card": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/ersatzkarte-bestellen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Ordering replacement card"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/order-pin": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/pin-bestellen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Order a new PIN code"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/pointup": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/pointup-kreditkarten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "pointup credit card: Help Center & Card Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/poinz-cards": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/poinz-cards"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "poinz Cards: Help Center & Card Service"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/power-of-attorney": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/vollmacht"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Issuing power of attorney"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/register-apple-pay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/apple-pay-einrichten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Apple Pay registration"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/register-samsung-pay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/samsung-pay-einrichten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Samsung Pay registration"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/register-swatchpay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/swatchpay-einrichten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Swatch Pay activation"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/security-tips": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/sicherheitstipps"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Security tips for credit cards"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/setting-up-googlepay": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/googlepay-einrichten"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Setting up Google Pay"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/swisscard-app-new-device": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/swisscard-app-neues-geraet"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Activate the Swisscard app on new device"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/swisscard-login": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/swisscard-login"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Swisscard Login"
+ },
+ "https://www.swisscard.ch/en/private-customers/services/swisscard-login-create": {
+  "alternates": {
+   "de": "https://www.swisscard.ch/de/privatkunden/services/swisscard-login-erstellen"
+  },
+  "lang": "en",
+  "site": "www.swisscard.ch",
+  "title": "Create a Swisscard Login"
+ }
+}

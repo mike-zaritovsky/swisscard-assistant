@@ -1,0 +1,11 @@
+{
+  "name": "swisscard-examples",
+  "private": true,
+  "workspaces": [
+    "web-shared",
+    "swisscard_demo/storefront-web"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present"
+  }
+}

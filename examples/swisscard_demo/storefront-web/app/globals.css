@@ -1,0 +1,147 @@
+/*
+ * Copyright 2026 Anthropic PBC
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+@import "tailwindcss";
+@source "../../../web-shared";
+@import "../../../web-shared/base.css";
+
+/*
+ * Swisscard's design language as swisscard.ch renders it: white ground, grey wells, dark grey
+ * body text, navy headings, a bright blue for actions and links, square corners, uppercase buttons.
+ */
+
+:root {
+  --ground: #ffffff;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --chrome: #ffffff;
+  --well: #f6f6f6;
+  --ink: #333333;
+  --ink-2: #4d4d4d;
+  --ink-soft: #6b6b6b;
+  --ink-faint: #9b9b9b;
+  --navy: #263c53;
+  --line: #e1e1e1;
+  --line-strong: #cccccc;
+  --accent: #4187de;
+  --accent-strong: #2a6fc4;
+  --accent-soft: #eaf2fc;
+  --accent-ink: #1f5596;
+  --link: #2878c8;
+  --on-accent: #ffffff;
+  --ok: #2e7d4f;
+  --ok-soft: #e6f3ea;
+  --warn: #a86400;
+  --warn-soft: #fdf3e1;
+  --danger: #c8102e;
+  --danger-soft: #fcebee;
+  --info: #2878c8;
+  --info-soft: #eaf2fc;
+  --violet: #5b4bc4;
+  --violet-soft: #efedfb;
+  --star: #f0a500;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.16);
+  --radius: 0px;
+}
+
+body {
+  font-family: "Lato", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  text-rendering: geometricPrecision;
+}
+
+.font-heading {
+  font-family: "benton-sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: -0.005em;
+}
+
+/* Links in answers read as the site's links. */
+main a {
+  color: var(--link);
+}
+main a:hover {
+  text-decoration: underline;
+}
+
+/* The site has square corners everywhere; the shared composer is rounded by default. */
+.composer,
+.composer button[type="submit"] {
+  border-radius: 0;
+  box-shadow: none;
+}
+.composer button[type="submit"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* Conversation chrome the shared components render. */
+.user-bubble {
+  border-radius: 0;
+  background: var(--navy);
+  color: var(--surface);
+}
+.chip {
+  border-radius: 0;
+  border: 1px solid var(--accent);
+  background: var(--card);
+  padding: 6px 13px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent-strong);
+  transition: background-color 150ms, color 150ms;
+}
+.chip:hover:not(:disabled) {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.chip:disabled {
+  opacity: 0.5;
+}
+.btn-primary,
+.btn-outline,
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: background-color 150ms, color 150ms, border-color 150ms;
+}
+.btn-primary {
+  background: var(--accent);
+  padding: 10px 18px;
+  font-size: 13.5px;
+  color: var(--on-accent);
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-strong);
+}
+.btn-primary:disabled {
+  background: var(--well);
+  color: var(--ink-soft);
+}
+.btn-outline {
+  border: 2px solid var(--accent);
+  padding: 7px 14px;
+  font-size: 12.5px;
+  color: var(--accent-strong);
+}
+.btn-outline:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.btn-ghost {
+  padding: 6px 10px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+.btn-ghost:hover {
+  color: var(--navy);
+  background: var(--well);
+}

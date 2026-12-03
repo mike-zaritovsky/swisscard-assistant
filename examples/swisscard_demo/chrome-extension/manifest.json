@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Swisscard AI Assistant (demo)",
+  "description": "Adds the Swisscard AI Assistant to the header of www.swisscard.ch, for demos. Affects swisscard.ch only.",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://www.swisscard.ch/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "swisscard-csp",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.swisscard.ch/*"
+      ],
+      "js": [
+        "config.js",
+        "swisscard-embed.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "card_blocking": {
+    "phone": "+41 44 659 69 03",
+    "urgent": true,
+    "en": {
+      "title": "Block your card now",
+      "hours": "24 hours a day, 365 days a year",
+      "lines": [
+        "Call the emergency number to block your Swisscard credit or prepaid card immediately.",
+        "Or block it yourself in the Swisscard app (Swisscard Login).",
+        "A replacement card can be sent by courier anywhere in the world; ask about emergency cash."
+      ],
+      "link": {
+        "label": "Blocking credit cards",
+        "url": "https://www.swisscard.ch/en/private-customers/services/block-credit-card"
+      },
+      "app_link": {
+        "label": "Block in the app",
+        "url": "https://redirect.swisscard.ch/?feature=block_card"
+      }
+    },
+    "de": {
+      "title": "Karte jetzt sperren",
+      "hours": "24 Stunden am Tag, 365 Tage im Jahr",
+      "lines": [
+        "Rufen Sie die Notfallnummer an, um Ihre Swisscard Kredit- oder Prepaidkarte sofort zu sperren.",
+        "Oder sperren Sie die Karte selbst in der Swisscard App (Swisscard Login).",
+        "Eine Ersatzkarte kann weltweit per Kurier zugestellt werden; fragen Sie nach Notfallbargeld."
+      ],
+      "link": {
+        "label": "Kreditkarten sperren",
+        "url": "https://www.swisscard.ch/de/privatkunden/services/kreditkarte-sperren"
+      },
+      "app_link": {
+        "label": "In der App sperren",
+        "url": "https://redirect.swisscard.ch/?feature=block_card"
+      }
+    }
+  },
+  "customer_service": {
+    "phone": null,
+    "en": {
+      "title": "Swisscard customer service",
+      "hours": null,
+      "lines": [
+        "Use the product-specific service number on the back of your card or on your statement.",
+        "Transactions, balance, limit and statements are in the Swisscard app.",
+        "Written contact: Swisscard AECS GmbH, Neugasse 18, P.O. Box, CH-8810 Horgen."
+      ],
+      "link": {
+        "label": "Contact",
+        "url": "https://www.swisscard.ch/en/contact"
+      },
+      "app_link": {
+        "label": "Swisscard app",
+        "url": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/swisscard-app"
+      }
+    },
+    "de": {
+      "title": "Swisscard Kundendienst",
+      "hours": null,
+      "lines": [
+        "Nutzen Sie die produktspezifische Servicenummer auf der Rückseite Ihrer Karte oder auf Ihrer Rechnung.",
+        "Transaktionen, Saldo, Limite und Rechnungen finden Sie in der Swisscard App.",
+        "Schriftlich: Swisscard AECS GmbH, Neugasse 18, Postfach, CH-8810 Horgen."
+      ],
+      "link": {
+        "label": "Kontakt",
+        "url": "https://www.swisscard.ch/de/kontakt"
+      },
+      "app_link": {
+        "label": "Swisscard App",
+        "url": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/swisscard-app"
+      }
+    }
+  },
+  "app_support": {
+    "phone": "+41 44 659 64 92",
+    "en": {
+      "title": "Technical support: Swisscard app and Web Services",
+      "hours": null,
+      "lines": [
+        "For login, registration and technical questions about the Swisscard app and Web Services."
+      ],
+      "link": {
+        "label": "Swisscard app",
+        "url": "https://www.swisscard.ch/en/private-customers/credit-card-services/digital-services/swisscard-app"
+      }
+    },
+    "de": {
+      "title": "Technischer Support: Swisscard App und Web Services",
+      "hours": null,
+      "lines": [
+        "Für Login, Registrierung und technische Fragen zur Swisscard App und zu den Web Services."
+      ],
+      "link": {
+        "label": "Swisscard App",
+        "url": "https://www.swisscard.ch/de/privatkunden/kreditkartendienstleistungen/digital-services/swisscard-app"
+      }
+    }
+  },
+  "merchants": {
+    "phone": "+41 44 659 64 44",
+    "en": {
+      "title": "American Express acceptance for merchants",
+      "hours": null,
+      "lines": [
+        "Customer service for merchants: +41 44 659 64 44.",
+        "24 h authorization: +41 44 659 66 66."
+      ],
+      "link": {
+        "label": "Solutions for merchants",
+        "url": "https://www.swisscard.ch/en/business-customers/merchants"
+      }
+    },
+    "de": {
+      "title": "American Express Akzeptanz für Händler",
+      "hours": null,
+      "lines": [
+        "Kundendienst für Händler: +41 44 659 64 44.",
+        "24-h-Autorisierung: +41 44 659 66 66."
+      ],
+      "link": {
+        "label": "Lösungen für Händler",
+        "url": "https://www.swisscard.ch/de/firmenkunden/haendler"
+      }
+    }
+  }
+}

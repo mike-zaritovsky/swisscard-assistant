@@ -1,0 +1,401 @@
+[
+ {
+  "product_id": "AMEX-PLATINUM",
+  "title": "American Express Platinum Card",
+  "brand": "American Express",
+  "category": "Private customers",
+  "labels": [
+   "Lounge access",
+   "Travel insurance",
+   "Membership Rewards",
+   "Premium"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:e66d8c06-b325-492d-b03e-5436a2d819a4/hash/-1243098624/ratio/8:5/version/1712902474/width/448/american-express-platinum-560x353px.png",
+  "attributes": {
+   "network": "American Express",
+   "annual_fee": "not stated on the website; see the card page",
+   "bonus_program": "Membership Rewards: 1 point per CHF 1 spent; 45,000 welcome points",
+   "lounge_access": "Unlimited: American Express Global Lounge Collection (Priority Pass, Centurion, Plaza Premium), over 1,550 lounges",
+   "insurance": "Travel cancellation and curtailment, foreign travel medical expenses, luggage, transport accident, comprehensive rental car, purchase protection, ticket insurance, extended guarantee",
+   "card_material": "Metal",
+   "page_en": "https://www.americanexpress.ch/en/cards/private-customers-cards/platinum-card",
+   "page_de": "https://www.americanexpress.ch/de/karten/privatkunden-karten/platinum-card"
+  },
+  "short_description": "The premium metal card for frequent travellers: unlimited lounge access, a full travel and shopping insurance package, and annual travel and dining credits.",
+  "long_description": "Welcome: 45,000 Membership Rewards points. Annual extras: SWISS voucher worth CHF 100 (SWISS Flight Gift Card), CHF 200 SIXT ride travel credit, Dining Credit of up to CHF 160 at GaultMillau restaurants in Switzerland. Travel: unlimited access to over 1,550 airport lounges, hotel programs with elite status, rental car programs, International Airline Program (up to 20% off with partner airlines), Platinum Travel & Lifestyle Service 24/7. Optional foreign currency card in EUR or USD to avoid foreign exchange fees. Points do not expire and can be transferred to airline programs such as Miles & More.",
+  "specs": {
+   "Membership Rewards": "1 point per CHF 1",
+   "Welcome bonus": "45,000 points",
+   "Lounges": "Unlimited, over 1,550",
+   "Dining Credit": "Up to CHF 160 per year (GaultMillau)",
+   "SIXT ride credit": "CHF 200 per year",
+   "SWISS voucher": "CHF 100 per year"
+  },
+  "currency": "CHF",
+  "image_url": "/cards/amex-platinum.png"
+ },
+ {
+  "product_id": "AMEX-GOLD",
+  "title": "American Express Gold Card",
+  "brand": "American Express",
+  "price": 350,
+  "category": "Private customers",
+  "labels": [
+   "Lounge access",
+   "Membership Rewards",
+   "Travel insurance"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:858233ea-a21a-44d1-a501-5a9966fcf72e/hash/-480236689/ratio/8:5/version/1712902474/width/448/american-express-gold.png",
+  "attributes": {
+   "network": "American Express",
+   "annual_fee": "CHF 350; half in the first year",
+   "bonus_program": "Membership Rewards: 1 point per CHF 1 spent; 15,000 welcome points",
+   "lounge_access": "Free Priority Pass membership with two lounge visits per year (over 1,800 lounges)",
+   "insurance": "Travel inconvenience (flight or luggage delays), transport accident and vehicle assistance, foreign travel medical expenses, shopping insurance",
+   "page_en": "https://www.americanexpress.ch/en/cards/private-customers-cards/gold-card",
+   "page_de": "https://www.americanexpress.ch/de/karten/privatkunden-karten/gold-card"
+  },
+  "short_description": "Travel, dining and shopping benefits: Priority Pass with two lounge visits a year, a CHF 100 dining credit, and 1 Membership Rewards point per franc.",
+  "long_description": "Dining Credit of CHF 25 per quarter (CHF 100 per year) for restaurants and food delivery in Switzerland. American Express Selects offers, Formula 1 ticket presales. 15,000 welcome points; half the annual fee in the first year.",
+  "specs": {
+   "Membership Rewards": "1 point per CHF 1",
+   "Welcome bonus": "15,000 points",
+   "Lounges": "2 Priority Pass visits per year",
+   "Dining Credit": "CHF 100 per year"
+  },
+  "currency": "CHF",
+  "image_url": "/cards/amex-gold.png"
+ },
+ {
+  "product_id": "AMEX-CARD",
+  "title": "American Express Card",
+  "brand": "American Express",
+  "price": 140,
+  "category": "Private customers",
+  "labels": [
+   "Membership Rewards",
+   "Everyday"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:8f6c514a-7982-41a9-a359-16791cea3a63/hash/1584541167/ratio/8:5/version/1712902474/width/448/american-express-card.png",
+  "attributes": {
+   "network": "American Express",
+   "annual_fee": "CHF 140; waived in the first year",
+   "bonus_program": "Membership Rewards: 1 point per CHF 2 spent",
+   "insurance": "Transport accident, luggage (delayed baggage), purchase protection, travel inconvenience; expandable with additional packages",
+   "page_en": "https://www.americanexpress.ch/en/cards/private-customers-cards/americanexpress-card",
+   "page_de": "https://www.americanexpress.ch/de/karten/privatkunden-karten/americanexpress-card"
+  },
+  "short_description": "The classic American Express card for everyday spending: Membership Rewards points, shopping and travel insurance, no fixed spending limit.",
+  "long_description": "Annual fee waived in the first year. No fixed spending limit. Points do not expire while you hold a valid card. Contactless and mobile payment, Swisscard app.",
+  "specs": {
+   "Membership Rewards": "1 point per CHF 2",
+   "First year": "No annual fee"
+  },
+  "currency": "CHF",
+  "image_url": "/cards/amex-card.png"
+ },
+ {
+  "product_id": "MM-CLASSIC",
+  "title": "SWISS Miles & More Classic",
+  "brand": "Miles & More",
+  "price": 120,
+  "category": "Private customers",
+  "labels": [
+   "Airline miles",
+   "Card duo",
+   "Travel insurance"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:2f36fdff-b58a-49b7-8249-fc6f2a53da67/hash/-547109292/ratio/8:5/version/1712902474/width/448/swiss-miles-and-more-classic-triple.png",
+  "attributes": {
+   "network": "Card duo: American Express Classic plus Visa Classic or World Mastercard Standard",
+   "annual_fee": "CHF 120 (additional cards CHF 60)",
+   "bonus_program": "Miles & More: 1.5 miles per CHF 2 with the American Express card, 0.6 miles with Visa or Mastercard; 2,000 welcome miles",
+   "insurance": "Transport accident up to CHF 700,000, search, rescue and recovery up to CHF 60,000, travel inconvenience",
+   "foreign_currency_fee": "2.5%",
+   "page_en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/classic",
+   "page_de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/classic"
+  },
+  "short_description": "The entry card duo for collecting Miles & More miles on everyday purchases, with travel insurance.",
+  "long_description": "Miles do not expire while you use the card. MilesPay: pay with miles. Additional insurance and SWISS travel packages available.",
+  "specs": {
+   "Miles per CHF 2": "1.5 (Amex) / 0.6 (Visa, Mastercard)",
+   "Welcome miles": "2,000",
+   "Additional card": "CHF 60"
+  },
+  "currency": "CHF",
+  "image_url": "/cards/mm-classic.png"
+ },
+ {
+  "product_id": "MM-GOLD",
+  "title": "SWISS Miles & More Gold",
+  "brand": "Miles & More",
+  "price": 220,
+  "category": "Private customers",
+  "labels": [
+   "Airline miles",
+   "Card duo",
+   "Travel insurance"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:aec22344-6d2b-4e9a-a71b-3feb8fc62522/hash/1062090134/ratio/8:5/version/1712902474/width/448/swiss-miles-and-more-gold-triple.png",
+  "attributes": {
+   "network": "Card duo: American Express Gold plus Visa Gold or World Mastercard Gold",
+   "annual_fee": "CHF 220 (additional cards CHF 80)",
+   "bonus_program": "Miles & More: 2 miles per CHF 2 with the American Express card, 0.8 miles with Visa or Mastercard; 5,000 welcome miles",
+   "insurance": "Transport accident up to CHF 700,000, search, rescue and recovery up to CHF 60,000, travel inconvenience, shopping insurance up to CHF 750",
+   "foreign_currency_fee": "2.5%",
+   "page_en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/gold",
+   "page_de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/gold"
+  },
+  "short_description": "More miles and more service: 2 miles per CHF 2, 5,000 welcome miles, travel and shopping insurance, Sixt membership.",
+  "long_description": "Up to 10% discount with Sixt Rent a Car and up to 20% on SIXT limousine service.",
+  "specs": {
+   "Miles per CHF 2": "2 (Amex) / 0.8 (Visa, Mastercard)",
+   "Welcome miles": "5,000",
+   "Additional card": "CHF 80"
+  },
+  "currency": "CHF",
+  "image_url": "/cards/mm-gold.png"
+ },
+ {
+  "product_id": "MM-PLATINUM",
+  "title": "SWISS Miles & More Platinum",
+  "brand": "Miles & More",
+  "price": 700,
+  "category": "Private customers",
+  "labels": [
+   "Airline miles",
+   "Card duo",
+   "Travel insurance",
+   "Premium"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:89395353-58df-4089-b8e1-753862b4e1bc/hash/-409919611/ratio/8:5/version/1712902474/width/448/swiss-miles-and-more-platinum-triple.png",
+  "attributes": {
+   "network": "Card duo: American Express Platinum plus Visa Platinum or World Mastercard Platinum",
+   "annual_fee": "CHF 700 (additional cards CHF 200)",
+   "bonus_program": "Miles & More: 2.4 miles per CHF 2 with the American Express card, 1 mile with Visa or Mastercard; 10,000 welcome miles",
+   "insurance": "Transport accident up to CHF 1,000,000, foreign travel medical up to CHF 10,000, search and rescue up to CHF 60,000, travel cancellation and curtailment up to CHF 15,000, rental car loss damage waiver up to CHF 80,000, travel inconvenience, purchase protection up to CHF 2,000",
+   "foreign_currency_fee": "2.5%",
+   "extras": "SWISS First Class check-in, SIXT membership",
+   "page_en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/platinum",
+   "page_de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/platinum"
+  },
+  "short_description": "The premium Miles & More card duo: the most miles per franc, First Class check-in, and the full travel insurance package.",
+  "long_description": "Up to 15% discount with Sixt Rent a Car and up to 20% on SIXT limousine service.",
+  "specs": {
+   "Miles per CHF 2": "2.4 (Amex) / 1 (Visa, Mastercard)",
+   "Welcome miles": "10,000",
+   "Additional card": "CHF 200"
+  },
+  "currency": "CHF",
+  "image_url": "/cards/mm-platinum.png"
+ },
+ {
+  "product_id": "MM-STATUS",
+  "title": "SWISS Miles & More cards for status customers",
+  "brand": "Miles & More",
+  "price": 0,
+  "category": "Private customers",
+  "labels": [
+   "Airline miles",
+   "Card duo",
+   "Status customers"
+  ],
+  "image_source": "https://www.miles-and-more-cards.ch/.imaging/flex/jcr:b032952b-d482-4011-853b-c9d24c3828ab/hash/-1914734647/ratio/8:5/version/1712902474/width/448/swiss-miles-and-more-gold.png",
+  "attributes": {
+   "network": "Card duo: American Express plus World Mastercard",
+   "annual_fee": "Reduced for HON Circle, Senator and Frequent Traveller members: Classic Plus from CHF 0, Gold Plus from CHF 0, Platinum Status CHF 500",
+   "bonus_program": "Miles & More: up to 1.5 (Classic Plus), 2 (Gold Plus) or 2.4 (Platinum Status) miles per CHF 2",
+   "eligibility": "Miles & More status customers (HON Circle, Senator, Frequent Traveller)",
+   "page_en": "https://www.miles-and-more-cards.ch/en/private-customers/credit-cards/creditcards-for-status-costumers",
+   "page_de": "https://www.miles-and-more-cards.ch/de/privatkunden/kreditkarten/kreditkarten-fuer-statuskunden"
+  },
+  "short_description": "Classic Plus, Gold Plus and Platinum Status: the Miles & More card duos with reduced annual fees and a ValuePack for status customers.",
+  "long_description": "ValuePack with a flight gift card and discounted lounge access every year (Classic Plus and Gold Plus).",
+  "specs": {},
+  "currency": "CHF",
+  "image_url": "/cards/mm-status.png"
+ },
+ {
+  "product_id": "CASHBACK",
+  "title": "Cashback Cards",
+  "brand": "Cashback Cards",
+  "price": 0,
+  "category": "Private customers",
+  "labels": [
+   "Cashback",
+   "No annual fee",
+   "Card duo"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:209d3b94-fe75-4463-bfe0-90ee5f9d193e/hash/-771731630/ratio/8:5/version/1712902474/width/448/cashback-amex-visa-mc.png",
+  "attributes": {
+   "network": "Card duo: Cashback Cards American Express plus World Mastercard or Visa",
+   "annual_fee": "CHF 0",
+   "bonus_program": "Cashback: 1% with the American Express card, 0.25% with Mastercard or Visa, credited once a year; 5% welcome cashback in the first three months, up to CHF 100",
+   "insurance": "Return Protection Insurance up to CHF 1,000 worldwide; purchase protection available at extra cost",
+   "foreign_currency_fee": "2.5%",
+   "paper_statement_fee": "CHF 1.95",
+   "page_en": "https://www.cashback-cards.ch/en/cards",
+   "page_de": "https://www.cashback-cards.ch/de/cards"
+  },
+  "short_description": "Free credit cards with money back on every payment: up to 1% cashback, no annual fee, up to CHF 100 welcome bonus.",
+  "long_description": "Installment option. Refer a friend and earn CHF 40. Managed in the Swisscard app.",
+  "specs": {
+   "Cashback": "1% (Amex) / 0.25% (Mastercard, Visa)",
+   "Welcome cashback": "5% for 3 months, up to CHF 100",
+   "Annual fee": "CHF 0"
+  },
+  "currency": "CHF",
+  "image_url": "/cards/cashback.png"
+ },
+ {
+  "product_id": "SWISSCARD-CC",
+  "title": "swisscard credit card",
+  "brand": "swisscard",
+  "price": 0,
+  "category": "Private customers",
+  "labels": [
+   "No annual fee",
+   "No foreign currency fees",
+   "Digital"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:8168469e-f54b-45b5-b13b-7b9914cefa15/hash/1764042038/ratio/8:5/version/1754570116/width/448/swisscard-kreditkarte-gross.png",
+  "attributes": {
+   "network": "Visa",
+   "annual_fee": "CHF 0",
+   "foreign_currency_fee": "None: no fees for payments in foreign currency or abroad",
+   "insurance": "Return Protection Insurance",
+   "bonus_program": "None",
+   "page_en": "https://www.getswisscard.ch/en",
+   "page_de": "https://www.getswisscard.ch/de"
+  },
+  "short_description": "The free, app-first Visa card: no annual fee, no foreign currency fees, no visible card data, managed entirely in the app.",
+  "long_description": "Monthly billing, not linked to your bank account, no top-ups. No card data printed on the card. Swiss customer service.",
+  "specs": {
+   "Annual fee": "CHF 0",
+   "Foreign currency fee": "None"
+  },
+  "currency": "CHF",
+  "image_url": "/cards/swisscard-cc.png"
+ },
+ {
+  "product_id": "SME-SILVER",
+  "title": "SWISS SME Silver",
+  "brand": "Miles & More",
+  "price": 120,
+  "category": "Business customers",
+  "labels": [
+   "Business",
+   "Airline miles"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:d1cdc0bc-9315-47fa-b50c-7170af24eb7b/hash/-1847041636/ratio/8:5/version/1681378668/width/448/swiss-kmu-silver.png",
+  "attributes": {
+   "network": "American Express and Mastercard business cards",
+   "annual_fee": "CHF 120; half in the first year (CHF 60 credit)",
+   "bonus_program": "Up to 1.5 miles per CHF 2; up to 8 BenefitPoints per CHF 2 on flight tickets; 2,500 welcome miles per card",
+   "insurance": "Travel inconvenience, luggage, fraudulent card use (company)",
+   "page_en": "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-silver",
+   "page_de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-silver"
+  },
+  "short_description": "The entry business card package: miles for employees, BenefitPoints for the company, and travel insurance.",
+  "specs": {},
+  "currency": "CHF",
+  "image_url": "/cards/sme-silver.png"
+ },
+ {
+  "product_id": "SME-GOLD",
+  "title": "SWISS SME Gold",
+  "brand": "Miles & More",
+  "price": 220,
+  "category": "Business customers",
+  "labels": [
+   "Business",
+   "Airline miles"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:7b968988-d7dc-4b6b-92d9-742a0f4295c0/hash/5997795/ratio/8:5/version/1681378668/width/448/swiss-kmu-gold.png",
+  "attributes": {
+   "network": "American Express and Mastercard business cards",
+   "annual_fee": "CHF 220; half in the first year (CHF 110 credit)",
+   "bonus_program": "Up to 2 miles per CHF 2; up to 8 BenefitPoints per CHF 2 on flight tickets; 2,500 welcome miles per card; 4,000 BenefitPoints",
+   "insurance": "Travel inconvenience, luggage, fraudulent card use, trip cancellation, international health, purchase protection",
+   "page_en": "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-gold",
+   "page_de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-gold"
+  },
+  "short_description": "The business package for companies with regular travel: more miles, extended insurance, CompanyOnline expense management.",
+  "specs": {},
+  "currency": "CHF",
+  "image_url": "/cards/sme-gold.png"
+ },
+ {
+  "product_id": "SME-PLATINUM",
+  "title": "SWISS SME Platinum",
+  "brand": "Miles & More",
+  "price": 700,
+  "category": "Business customers",
+  "labels": [
+   "Business",
+   "Airline miles",
+   "Premium"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:361aa405-95a6-499e-a926-0fe34865f1b3/hash/-1403957387/ratio/8:5/version/1681378668/width/448/swiss-kmu-platinum.png",
+  "attributes": {
+   "network": "American Express and Mastercard business cards",
+   "annual_fee": "CHF 700; half in the first year (CHF 350 credit)",
+   "bonus_program": "Up to 2.4 miles per CHF 2; up to 8 BenefitPoints per CHF 2 on flight tickets; 5,000 welcome miles",
+   "insurance": "Premium travel insurance, luggage, fraudulent card use",
+   "extras": "SWISS First Class check-in, lounge access, fast lanes",
+   "page_en": "https://www.miles-and-more-cards.ch/en/business-clients/credit-cards/swiss-sme-platinum",
+   "page_de": "https://www.miles-and-more-cards.ch/de/firmenkunden/kreditkarten/swiss-kmu-platinum"
+  },
+  "short_description": "The premium business package for frequent flyers: maximum miles, First Class check-in, premium insurance.",
+  "specs": {},
+  "currency": "CHF",
+  "image_url": "/cards/sme-platinum.png"
+ },
+ {
+  "product_id": "MC-BUSINESS-STANDARD",
+  "title": "Swisscard Mastercard Business Standard",
+  "brand": "Mastercard",
+  "category": "Business customers",
+  "labels": [
+   "Business",
+   "Expense management"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:d9eb1f39-0da7-4dca-bb78-483499055870/hash/-702633483/ratio/8:5/version/1684328939/width/448/mastercard-business-standard.png",
+  "attributes": {
+   "network": "Mastercard",
+   "annual_fee": "No annual fee in the first year",
+   "insurance": "Transport accident insurance",
+   "extras": "Company logo or own design on the card",
+   "page_en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-business-standard",
+   "page_de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-business-standard"
+  },
+  "short_description": "The business Mastercard for simple expense management, with worldwide acceptance and cost control.",
+  "specs": {},
+  "currency": "CHF",
+  "image_url": "/cards/mc-business-standard.png"
+ },
+ {
+  "product_id": "MC-BUSINESS-GOLD",
+  "title": "Swisscard Mastercard Business Gold",
+  "brand": "Mastercard",
+  "price": 150,
+  "category": "Business customers",
+  "labels": [
+   "Business",
+   "Expense management",
+   "Spending bonus"
+  ],
+  "image_source": "https://www.swisscard.ch/.imaging/flex/jcr:bf490d8a-4a3d-48ed-b179-995d7f6fe879/hash/1211894857/ratio/8:5/version/1684328995/width/448/mastercard-gold-business.png",
+  "attributes": {
+   "network": "Mastercard",
+   "annual_fee": "No annual fee in the first year, then CHF 150; reduced or waived by the card spending bonus",
+   "insurance": "Extended business insurance benefits",
+   "page_en": "https://www.swisscard.ch/en/business-customers/business-cards/card-overview/mastercard-business-gold",
+   "page_de": "https://www.swisscard.ch/de/firmenkunden/firmenkarten/karten-uebersicht/mastercard-business-gold"
+  },
+  "short_description": "The business Mastercard with a spending bonus that reduces or cancels the annual fee from a certain turnover.",
+  "specs": {},
+  "currency": "CHF",
+  "image_url": "/cards/mc-business-gold.png"
+ }
+]
