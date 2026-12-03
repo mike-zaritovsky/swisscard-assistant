@@ -15,7 +15,7 @@ export default function GuideCard({ payload }: { payload: GuidePayload }) {
           <li key={index} className="grid grid-cols-[28px_1fr] gap-3">
             <span className="grid h-7 w-7 place-items-center bg-(--accent) text-[13px] font-bold text-white">{index + 1}</span>
             <div>
-              <div className="text-[15px] font-bold text-(--navy)">{section.heading}</div>
+              <div className="text-[15px] font-bold text-(--navy)">{section.heading.replace(/^\d+[.)]\s*/, "")}</div>
               <p className="mt-0.5 text-[14.5px] leading-relaxed text-(--ink)">{section.body}</p>
             </div>
           </li>

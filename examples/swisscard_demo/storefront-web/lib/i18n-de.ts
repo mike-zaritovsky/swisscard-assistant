@@ -58,6 +58,21 @@ registerTranslations("de", {
   Contact: "Kontakt",
   Urgent: "Dringend",
 
+  // Card names and tags from the catalog
+  "swisscard credit card": "swisscard Kreditkarte",
+  "Lounge access": "Lounge-Zugang",
+  "Travel insurance": "Reiseversicherung",
+  Premium: "Premium",
+  Everyday: "Alltag",
+  "Airline miles": "Flugmeilen",
+  "Card duo": "Kartenduo",
+  "Status customers": "Statuskunden",
+  "No foreign currency fees": "Keine Fremdwährungsgebühren",
+  Digital: "Digital",
+  Business: "Firmenkunden",
+  "Expense management": "Spesenverwaltung",
+  "Spending bonus": "Umsatzbonus",
+
   // Activity lines
   "Checking the policies…": "Durchsuche die Swisscard Websites…",
   "Searching the catalog…": "Durchsuche die Karten…",

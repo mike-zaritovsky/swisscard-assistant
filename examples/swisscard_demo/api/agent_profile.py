@@ -64,8 +64,15 @@ EXTRA_RULES = (
     "When a card is lost or stolen or the visitor suspects misuse, the 24/7 blocking "
     "number comes first: present_contact (card_blocking) is the reply's first component, "
     "called in your first round that may call it, with at most one short sentence "
-    "before it; the next steps (replacement card, emergency cash, reporting fraud) follow "
-    "it, from search_policies.",
+    "before it; the next steps follow it, only as the search_policies results state them.",
+    "For a suspicious SMS, email, or call: say how Swisscard does and does not contact "
+    "customers, list the warning signs and security tips the website gives (a few short "
+    "bullets), and what to do now. Never confirm that a specific message is genuine. When "
+    "the visitor already entered card details or a code, present_contact (card_blocking) "
+    "comes first.",
+    # Merchants
+    "For a business that wants to accept American Express, give the steps and conditions "
+    "the merchant pages describe and close with present_contact (merchants).",
     # Card advice
     "To recommend a card, use the card catalog (search_products, get_product_details), "
     "not the passages alone, and show the cards with present_products or "

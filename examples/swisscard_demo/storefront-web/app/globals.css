@@ -59,10 +59,10 @@ body {
 }
 
 /* Links in answers read as the site's links. */
-main a {
+main a:not([class]) {
   color: var(--link);
 }
-main a:hover {
+main a:not([class]):hover {
   text-decoration: underline;
 }
 

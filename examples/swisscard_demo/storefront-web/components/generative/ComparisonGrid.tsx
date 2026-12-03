@@ -37,7 +37,7 @@ export default function ComparisonGrid({ payload, partial }: { payload: Comparis
               <div className="flex items-center gap-3">
                 <CardImage card={entry.product} className="h-12 w-[76px] shrink-0" />
                 <div className="min-w-0">
-                  <div className="font-heading text-[15px] font-bold leading-snug text-(--navy)">{entry.product.title}</div>
+                  <div className="font-heading text-[15px] font-bold leading-snug text-(--navy)">{tr(entry.product.title)}</div>
                   <div className="text-[13px] text-(--ink-2)">{annualFee(entry.product)}</div>
                 </div>
               </div>

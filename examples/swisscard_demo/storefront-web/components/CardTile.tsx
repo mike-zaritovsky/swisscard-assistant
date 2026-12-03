@@ -47,7 +47,7 @@ export default function CardTile({ card, reason }: { card: Card; reason?: string
       </div>
       <div className="flex flex-1 flex-col gap-2 p-4">
         <div className="text-[12px] font-semibold uppercase tracking-[0.06em] text-(--ink-soft)">{card.brand}</div>
-        <h4 className="font-heading text-[17px] font-bold leading-snug text-(--navy)">{card.title}</h4>
+        <h4 className="font-heading text-[17px] font-bold leading-snug text-(--navy)">{tr(card.title)}</h4>
         <div className="text-[14px] font-semibold text-(--ink)">{annualFee(card)}</div>
         {reason ? (
           <p className="border-l-[3px] border-(--accent) pl-2.5 text-[14px] leading-snug text-(--ink)">{reason}</p>

@@ -10,7 +10,7 @@ The visitor has a card and something to get done. Tell them what to do, in order
 ## Urgent: lost or stolen card, misuse
 
 - The blocking number comes first. `present_contact` with topic `card_blocking` is the reply's first component; before it, at most one sentence ("Block your card right away:").
-- Then the next steps from `search_policies` ("block card replacement card"): block in the app or by phone, a replacement card by courier, emergency cash, reporting fraudulent transactions. Keep it to a few lines or a short `present_guide`.
+- Then the next steps from `search_policies` ("block card replacement card"): how to block in the app or by phone, the replacement card, emergency cash, reporting fraudulent transactions, each only as the results describe it. Keep it to a few lines or a short `present_guide`.
 - Do not ask questions before the number is shown.
 
 ## Phishing and scams
